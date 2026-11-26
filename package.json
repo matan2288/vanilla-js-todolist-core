@@ -1,0 +1,24 @@
+{
+	"name": "vanilla-typescript",
+	"version": "1.0.0",
+	"description": "JavaScript and TypeScript example starter project",
+	"main": "app.html",
+	"scripts": {
+		"start": "parcel app.html",
+		"build": "parcel build app.html",
+		"format": "prettier --write ."
+	},
+	"dependencies": {
+		"parcel-bundler": "1.12.5"
+	},
+	"resolutions": {
+		"@babel/preset-env": "7.13.8"
+	},
+	"keywords": [
+		"javascript"
+	],
+	"devDependencies": {
+		"prettier": "^3.10.1",
+		"sass": "^1.108.2"
+	}
+}

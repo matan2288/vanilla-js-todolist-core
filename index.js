@@ -1,0 +1,11 @@
+import './src/utils/session-state.js';
+import './src/utils/navigation.js';
+import './src/utils/get-user-service.js';
+import './src/features/user-profile.js';
+import './src/features/add-task.js';
+import './src/features/filters.js';
+import './src/features/search.js';
+import './src/features/task-list.js';
+import './src/features/task-progress.js';
+import './src/features/filters.js';
+import './style.scss';
